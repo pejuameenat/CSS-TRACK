@@ -1,3 +1,9 @@
+ /* Palette
+   background: #FAF8FF
+   text:       #333333 -> contrast ≈ 12:1 (passes AA)
+   accent:     #7C3AED -> contrast ≈ 5.4:1 (passes AA)
+   heading:    #2F1C5F -> contrast ≈ 13.7:1 (passes AA)
+*/
 body{
     background-color:#FAF8FF;
 }
